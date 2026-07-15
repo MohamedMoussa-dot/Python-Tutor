@@ -1,0 +1,6 @@
+bson~=0.5.10
+pymongo~=4.7.3
+certifi~=2024.6.2
+ttkbootstrap~=1.10.1
+tkcode~=0.1.6
+pillow~=10.3.0
